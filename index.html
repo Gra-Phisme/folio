@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boulouh Belkis Loudjaine | Mining Engineer</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- 1. La bibliothèque Three.js principale -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <!-- 2. ACTIVATION DES MODULES 3D (À AJOUTER ICI) -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/OBJLoader.js"></script>
+    <!-- Chargeurs 3D -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/OBJLoader.js"></script>
+
+<!-- NOUVEAU : Chargeur IFC -->
+<!-- <script src="https://unpkg.com/web-ifc-three@0.0.126/IFCLoader.js"></script> -->
+    
+    <!-- 3. Icônes Lucide -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <canvas id="bg-canvas"></canvas>
+
+    <main>
+        <!-- NAVIGATION -->
+        <nav class="glass-nav">
+            <div class="logo">BBL<span>.ENG</span></div>
+            <div class="cta-buttons">
+                <a href="https://wa.me/213668688997" class="btn whatsapp-btn">WhatsApp</a>
+                <a href="mailto:loudjainebelkiss@gmail.com" class="btn email-btn">Email Me</a>
+            </div>
+        </nav>
+
+        <!-- HERO -->
+        <header class="hero">
+            <h1 class="reveal">BOULOUH BELKIS <br><span>LOUDJAINE</span></h1>
+            <p class="subtitle">Mining Geology Engineer </p>
+        </header>
+
+        <!-- BENTO GRID -->
+        <div class="bento-container">
+            <!-- SECTION: LEAPFROG 3D MODEL PROJECT -->
+<section class="bento-item full">
+    <i data-lucide="layers"></i>
+    <h2>3D Geological & Lithological Model (Leapfrog Geo)</h2>
+    <p style="margin-bottom: 1rem; color: #aaa;">
+        Implicit geological modeling using drillhole data to establish surface chronologies and intrusive contact boundaries.
+    </p>
+    
+    <div class="model-container">
+        <div id="leapfrog-canvas-container"></div>
+        
+        <div class="model-legend">
+            <h4>Lithology / Units</h4>
+            <div class="legend-item"><span class="dot qfp"></span> QFP (Quartz Feldspar Porphyry)</div>
+            <div class="legend-item"><span class="dot and"></span> AND (Andesite Sequence)</div>
+            <div class="legend-item"><span class="dot bas"></span> BAS (Basalt Deposit)</div>
+        </div>
+    </div>
+</section>
+            <!-- SECTION: EDUCATION -->
+            <section class="bento-item wide">
+                <i data-lucide="graduation-cap"></i>
+                <h2>Academic Path</h2>
+                <div class="timeline">
+                    <div class="entry">
+                        <span class="date">2021 — 2023</span>
+                        <h3>Master’s: Mineral Resources, Geomaterials & Env.</h3>
+                        <p>University Constantine 1</p>
+                    </div>
+                    <div class="entry">
+                        <span class="date">2018 — 2021</span>
+                        <h3>Bachelor’s: Applied Geology</h3>
+                        <p>University Constantine 1</p>
+                    </div>
+                    <div class="entry">
+                        <span class="date">2016 — 2017</span>
+                        <h3>Baccalaureate: Experimental Sciences</h3>
+                        <p>Ibn Badis High school</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION: SOFTWARE -->
+            <section class="bento-item">
+                <i data-lucide="monitor"></i>
+                <h2>Software</h2>
+                <ul class="skills-list">
+        
+                    <li>QGIS (Expert)</li>
+                    <li>Three.js / WebGL</li>
+                    <li>Leapfrog </li>
+                    <li>Surpac </li>
+                    <li>HTML & CSS</li>
+                    <li>ArcGIS & Python</li>
+                </ul>
+
+                <h2 style="margin-top: 20px;">geological skills</h2>
+                <ul>
+                    <li>Mineral exploration</li>
+                    <li>Geological characterization</li>
+                    <li>Lithostratigraphy</li>
+                </ul>
+            </section>
+
+            <!-- SECTION: WORK EXPERIENCE -->
+            <section class="bento-item wide">
+                <i data-lucide="briefcase"></i>
+                <h2>Professional Stages</h2>
+                <div class="work-grid">
+                    <div class="work-card">
+                        <h4>Stage in Geology Jijel</h4>
+                        <p>Regional geological study and understanding of various domains. <br>
+                            Field survey and data collection on regional geological characteristics.</p>
+                    </div>
+                    <div class="work-card">
+                        <h4>Stage in Geology  Bougaa, Setif</h4>
+                        <p>Study of hematite formation in the Anini mine. <br>
+                        Practical experience in mineral formation processe</p>
+                    </div>
+                    <div class="work-card">
+                        <h4>Stage in Geology  Tebessa </h4>
+                        <p>Lithostratigraphic and mineralization study in Tébessa region. <br>
+                        Fieldwork in Djebel Hameimat, Djebel Dyr, Kuif Zone, Elma Lebiod, and ENAG Granulates. <br>
+                        Competencies gained: lithostratigraphy, mineralogy, and geomaterials.</p>
+    
+                    </div>
+                    <div class="work-card">
+                        <h4>Trainer in Graphic Design and Computer Tools</h4>
+                        <p>Private Training Center Constantine <br>
+                            Teaching computer tools (Word, Excel, PowerPoint, basic programming). <br>
+                            Delivering courses in graphic design. <br>
+                            Supervising students in practical workshops and projects. <br>
+                            Developing training materials and supporting learnersʼ digital skills.</p>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION: LABORATORY -->
+            <section class="bento-item">
+                <i data-lucide="microscope"></i>
+                <h2>Lab Expertise</h2>
+                <p>XRD <br> XRF <br> Optical Microscopy <br>  Physico-mechanical testing.</p>
+            </section>
+
+            <!-- SECTION: THESIS -->
+            <section class="bento-item full">
+                <i data-lucide="mountain"></i>
+                <h2>Research Thesis (Master's)</h2>
+                <p>Characterization of Travertines from Hammam Ouled Achour and Hammam Beni Guecha. <br> Expert skills in rock identification and viability testing <br>
+                Techniques: X-Ray Diffraction (XRD), X-Ray Fluorescence (XRF), Optical Microscopy. 
+                <br>Conducted physico-mechanical tests: capillary absorption, porosity, density, ultrasonic analysis, uniaxial <br>
+                compression to assess the viability and quality of these deposits for use as constructive geomaterials</p>
+                
+            </section>
+        </div>
+    </main>
+
+    <script src="main.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+</html>
